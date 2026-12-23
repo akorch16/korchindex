@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:23:18.156Z",
+ "updated": "2026-12-23T14:01:10.978Z",
  "source": "finance.yahoo.com",
  "quotes": {
   "PLTR": {
@@ -93,8 +93,8 @@
   },
   "BYDDY": {
    "price": 7.15,
-   "date": "2026-12-21",
-   "open": 0
+   "date": "2026-12-23",
+   "open": 7.139999866485596
   },
   "KO": {
    "price": 93.28,
